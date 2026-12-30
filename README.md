@@ -71,7 +71,7 @@ VoiceFlow is an intelligent voice assistant that enables users to interact with 
 
 ![](https://github-readme-streak-stats.herokuapp.com/?user=HimanshuSinghYadav7&theme=tokyonight&hide_border=true)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=HimanshuSinghYadav7&color=blueviolet)](https://github.com/HimanshuSinghYadav7)
+[![Profile Views](https://komarev.com/ghpvc/?username=HimanshuSinghYadav7&color=blueviolet)](https://github.com/himanshusinghyadav07)
 
 </div>
 
